@@ -13,6 +13,8 @@ ENTRY_HEAD = "I'd spend my last $100 on a $98 train ticket to my best friend's c
 ENTRY_TAIL = "coffee, because the only thing a hundred bucks can still buy is showing up in person."
 ENTRY_LINE = ENTRY_HEAD + ENTRY_TAIL
 
+# Verified by running this script: entry.txt holds exactly 164 bytes, no newline.
+
 
 def main():
     out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
